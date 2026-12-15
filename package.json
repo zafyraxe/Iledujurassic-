@@ -1,0 +1,18 @@
+{
+  "name": "ile-du-jurassic",
+  "version": "9.4.0",
+  "description": "Île du Jurassic (v9.4 — Interface Noir & Rouge aux Petits Rubans Roses, Animations UI & Clés de Connexion Complexifiées)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "domain": "node configurer-domaine.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  },
+  "license": "MIT"
+}
